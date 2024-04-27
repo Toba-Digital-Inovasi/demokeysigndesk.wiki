@@ -1,4 +1,4 @@
-**KeySign Desktop** enables local digital document signing, allowing users to sign documents (using eMeterai) directly on their laptops without transferring them externally. Utilizing cryptographic algorithms, it generates and embeds digital signatures within the document file, ensuring integrity and authenticity. This enables secure, efficient, and convenient document signing processes entirely separated with 3rd party system.
+**KeySign Desktop** enables local digital document signing, allowing users to sign documents (using eMeterai) directly on their laptops without transferring them externally. Utilizing cryptographic algorithms, and fully integrated system with related Public CA providers based on an escrow subscriber's private key and hash signing. It generates and embeds digital signatures within the document file, ensuring integrity and authenticity. This enables secure, efficient, and convenient document signing processes entirely separated with 3rd party system.
 
 ![logo-ks](https://github.com/Toba-Digital-Inovasi/demokeysigndesk/blob/main/images/Keysign-Desktop-trans-01.png)
 
