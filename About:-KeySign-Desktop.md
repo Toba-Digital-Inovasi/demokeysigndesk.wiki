@@ -2,7 +2,7 @@
 
 ![logo-ks](https://github.com/Toba-Digital-Inovasi/demokeysigndesk/blob/main/images/Keysign-Desktop-trans-01.png)
 
-Some key features of KeySign Desktop for our Customer freely to use it, as following:
+Some key features of KeySign Desktop for our Customer to use our services (eMeterai and eSign), as following:
 1. **User Interface**: The desktop application boasts an intuitive interface, offering seamless navigation for users to access digital document signing functionalities swiftly.
 2. **Encryption Protocol**: Employing advanced encryption protocols, the software ensures the security and integrity of digital signatures, safeguarding sensitive documents from unauthorized access or tampering.
 3. **Signature Placement Options**: Users can precisely position digital signatures within documents, granting flexibility in signature placement according to document layout and user preferences.
