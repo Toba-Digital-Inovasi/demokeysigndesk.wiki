@@ -6,7 +6,7 @@
 ## Download Procedures
 Latest version [keysign:latest](https://github.com/Toba-Digital-Inovasi/demokeysigndesk/tree/main#download-link)
 
-1. **Download Repository**: Begin by downloading the application repository from GitHub. Navigate to the repository's URL and download the repository files as a ZIP archive.
+1. **Download Repository**: Begin by downloading the application repository from [keysign:latest](https://github.com/Toba-Digital-Inovasi/demokeysigndesk/tree/main#download-link). Navigate to the repository's URL and download the repository files as a ZIP archive.
 2. **Extract Files**: Once downloaded, extract the contents of the ZIP archive to a directory on the user's computer. Ensure that all files and directories are extracted successfully without any errors.
 3. **EXE Installation**: If the application provides an EXE installer, double-click the EXE installer file to initiate the installation process. Follow the on-screen instructions provided by the installer to complete the installation. Typically, this involves selecting installation directory, accepting license agreements, and confirming installation settings.
 4. **MSI Installation**: If the application provides an MSI installer, double-click the MSI installer file to initiate the installation process. Follow the on-screen instructions provided by the Windows Installer to complete the installation. This may involve selecting installation options, configuring settings, and confirming installation locations.
