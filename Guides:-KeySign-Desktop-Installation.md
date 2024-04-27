@@ -3,7 +3,7 @@
 2.
 3.
 
-## Download Procedures
+## Download & Installation Procedures
 Latest version [keysign:latest](https://github.com/Toba-Digital-Inovasi/demokeysigndesk/tree/main#download-link)
 
 1. **Download Repository**: Begin by downloading the application repository from [keysign:latest](https://github.com/Toba-Digital-Inovasi/demokeysigndesk/tree/main#download-link). Navigate to the repository's URL and download the repository files as a ZIP archive.
@@ -16,8 +16,3 @@ Latest version [keysign:latest](https://github.com/Toba-Digital-Inovasi/demokeys
 8. **Configuration Setup**: After the installation is complete, configure any necessary settings or parameters according to the user's preferences or system requirements. This may involve modifying configuration files, registry settings, or environment variables.
 9. **Shortcut Creation**: Optionally, create shortcuts or desktop icons for convenient access to the installed application. This simplifies the user experience and makes it easier to launch the application when needed.
 10. **Testing and Troubleshooting**: Once the installation is complete, thoroughly test the application to ensure all features and functionalities are working as expected. Address any issues or errors encountered during testing, and refer to the application documentation or support resources for troubleshooting guidance if needed.
-
-## Installation Procedures
-1.
-2.
-3.
