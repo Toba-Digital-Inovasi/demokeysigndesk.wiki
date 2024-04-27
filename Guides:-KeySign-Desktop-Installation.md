@@ -1,1 +1,1 @@
-![](images/Keysign-Desktop-trans.png)
+![](https://github.com/Toba-Digital-Inovasi/demokeysigndesk/blob/main/images/Keysign-Desktop-trans.png)
